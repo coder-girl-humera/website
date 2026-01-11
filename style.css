@@ -1,0 +1,110 @@
+body
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(219, 217, 214);
+    text-align: center;
+}
+body {
+    background: #f4f4f4;
+}
+/*Navbar*/
+.navbar{
+    background-color: #1e3a5f;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    
+}
+.nav-links li{
+    margin: 15px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+   
+}
+.menu-icon{
+display: none;
+font-size: 24px;
+cursor: pointer;
+}
+/*Man content */
+.main {
+    text-align: center;
+    padding: 60px;
+}
+.main h1{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.main p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.btn {
+    padding: 15p;
+    background: #1e90ff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-content: center;
+    
+}
+.btn:hover {
+    background: #005bb5;
+
+}
+/*Responsive*/
+/*Mobile view*/
+@media ( max-width:768px){
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        background-color: #1e3a5f;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 150%;
+        text-align: center;
+        padding: 10px;
+    }
+}
+.nav-links show{
+    display: flex;
+}
+.menu-icon{
+    display: block;
+}
+nav{
+    background-color:rgb(4, 4, 71);
+    padding: 15px;
+    text-align: center;
+}
+nav a{
+    margin-top: 100px;
+    width: 100%;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    position: sticky;
+    top: 50px;
+}
