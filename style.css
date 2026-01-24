@@ -78,12 +78,7 @@ nav a:hover {
     background: #f4f4f4;
 }
 
-/* ===== SERVICES INTRO ===== */
-.services-intro {
-    text-align: center;
-    padding: 40px 20px;
-    background: #eef7ff;
-}
+
 
 /* ===== CARD SECTION (ABOUT + SERVICES) ===== */
 .card-container {
